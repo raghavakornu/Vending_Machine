@@ -11,6 +11,13 @@
 
 On an FPGA (such as a Lattice iCE40 or Gowin LittleBee), the vending controller is synthesized into look-up tables (LUTs), carry chains, and flip-flops driven by a system clock.
 
+###  Testbench
+It contains the testcases for the vending machine. To view simulation results
+Run `iverilog vending.v tb_vending.v` in terminal 
+
+It has a waveform viewer in form of GTKWave (install https://gtkwave.sourceforge.net/). To view waveform
+Run `gtkwave vending_machine.vcd` in terminal
+
 ## 3. Converting to Embedded C (For Microcontrollers)
 
 ### Concept Mapping: Verilog to Embedded C
